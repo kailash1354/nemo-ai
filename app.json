@@ -1,0 +1,1 @@
+{"expo":{"android":{"adaptiveIcon":{"backgroundColor":"#07131F"},"package":"com.kailashaghav.nemoai"},"ios":{"bundleIdentifier":"com.kailashaghav.nemoai","supportsTablet":true},"name":"Nemo AI","orientation":"portrait","scheme":"nemoai","slug":"nemo-ai","splash":{"backgroundColor":"#07131F"},"userInterfaceStyle":"dark","version":"1.0.0","web":{"bundler":"metro"}}}
